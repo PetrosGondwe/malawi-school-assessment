@@ -1,0 +1,46 @@
+# Excel temporary files
+~$*.xlsx
+~$*.xls
+*.tmp
+
+# Compiled XML files
+*.xml
+
+# Python files
+*.pyc
+__pycache__/
+pyxform/
+*.pyo
+
+# macOS system files
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Windows system files
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+Desktop.ini
+
+# Backup files
+*.bak
+*.backup
+*.swp
+*.swo
+
+# Logs
+*.log
+
+# IDE files
+.vscode/
+.idea/
+*.sublime-*
+*.sublime-workspace
+
+# Large files
+*.zip
+*.rar
+*.7z
+*.tar.gz
